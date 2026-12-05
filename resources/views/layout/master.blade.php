@@ -44,14 +44,18 @@
         <link href="{{ mix('/assets/css/base.min.css') }}" rel="stylesheet">        
         <script defer src="{{ mix('/assets/js/base/index.min.js') }}"></script>
 
-        @stack('push-top')
 
-       <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TVM5BJQK"></script>
-       <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18614306997"></script>
+
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-18614306997');
         </script>
+
+        @stack('push-top')
         
         <!--Start of Tawk.to Script-->
         <script type="text/javascript">

@@ -6,35 +6,26 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Taxi Dominicana</title>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16596385055"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'AW-16596385055');
-    </script>
+ <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18614306997"></script>
 
-    @if(app()->getLocale() == "es")
-        <script>
-            gtag('event', 'conversion', {
-                'send_to': 'AW-16596385055/j-1ZCNuYscgZEJ_64uk9',
-                'value': `{!! $data['sales']['total'] !!}`,
-                'currency': `{!! $data['config']['currency'] !!}`,
-                'transaction_id': `{!! $data['config']['id'] !!}`,
-            });
-        </script>
-    @endif
-    @if(app()->getLocale() == "en")
-        <script>
-            gtag('event', 'conversion', {
-                'send_to': 'AW-16596385055/jwwWCNG6o7cZEJ_64uk9',
-                'value': `{!! $data['sales']['total'] !!}`,
-                'currency': `{!! $data['config']['currency'] !!}`,
-                'transaction_id': `{!! $data['config']['id'] !!}`,
-            });
-        </script>
-    @endif
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'AW-18614306997');
+</script>
+
+<!-- Google Ads - Conversion Reserva -->
+<script>
+    gtag('event', 'conversion', {
+        'send_to': 'AW-18614306997/aIYECP_07cUdELWR_6tF',
+        'value': @json((float) $data['sales']['total']),
+        'currency': @json($data['config']['currency']),
+        'transaction_id': @json((string) $data['config']['id'])
+    });
+</script>
 
     <script>
         (function () {
